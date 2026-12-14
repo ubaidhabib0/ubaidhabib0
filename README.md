@@ -1,17 +1,24 @@
 # Ubaid Ullah (Ubaid Habib)
 
-I’m a Software Engineering student at Abbottabad University of Science and Technology and the founder of UBIX. I build full-stack applications and document how the interface, API, and database work together.
+**Software Engineering student at Abbottabad University of Science and Technology · Founder of UBIX**
 
-[Portfolio](https://ubaid-habib.vercel.app/) · [UBIX](https://ubix-studio.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/ubaidhabib0/)
+I build full-stack applications with React and Next.js, Python APIs, and SQL databases. My current focus is developer tooling, from submitting an assessment to reviewing the findings.
 
-## Current work
+[Portfolio and case studies](https://ubaid-habib.vercel.app/) · [UBIX](https://ubix-studio.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/ubaidhabib0/)
 
-- **DevGuard AI** is my final-year project in development. It connects a Next.js dashboard, a FastAPI service, and a PostgreSQL data layer for code assessment and reports. [Frontend](https://github.com/ubaidhabib0/devguard-ai-frontend) · [API](https://github.com/ubaidhabib0/devguard-ai-backend) · [Database](https://github.com/ubaidhabib0/devguard-ai-database)
-- **UBIX** is the software brand under which I build and document projects. [Website source](https://github.com/ubaidhabib0/UBIX)
-- **Student Portal** is a student management project covering enrollment, attendance, and results. [Portfolio case study](https://ubaid-habib.vercel.app/#portal)
+## Projects
 
-## Tools and topics
+| Project | What I built or am building | Explore |
+| --- | --- | --- |
+| **DevGuard AI** | Final-year project in development. A Next.js dashboard, FastAPI service, and PostgreSQL database for submitting code, tracking assessments, and reviewing reports. | [Frontend](https://github.com/ubaidhabib0/devguard-ai-frontend) · [API](https://github.com/ubaidhabib0/devguard-ai-backend) · [Database](https://github.com/ubaidhabib0/devguard-ai-database) |
+| **Student Portal** | Student management workflows for enrollment, attendance, and results using Next.js, Express, and MongoDB. | [Case study](https://ubaid-habib.vercel.app/#portal) |
+| **UBIX** | The software brand behind my projects. I built the UBIX site with Next.js to share the work and its progress. | [Website](https://ubix-studio.vercel.app/) · [Source](https://github.com/ubaidhabib0/UBIX) |
 
-I work with React, Next.js, Bootstrap, Python, FastAPI, Express, PostgreSQL, MongoDB, and Git. I’m exploring retrieval-augmented generation and cached context for AI applications.
+## Technical skills
+
+- **Frontend** — React, Next.js, JavaScript, Bootstrap
+- **Backend** — Python, FastAPI, Node.js, Express, REST APIs
+- **Data and delivery** — SQL, PostgreSQL, MongoDB, Git, Docker, Vercel
+- **Currently exploring** — retrieval-augmented generation (RAG), cache-augmented generation (CAG), and Redis for application caching
 
 I’m open to software engineering internships and project collaborations. [Get in touch](https://ubaid-habib.vercel.app/#contact).
