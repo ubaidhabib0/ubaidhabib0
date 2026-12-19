@@ -59,6 +59,12 @@ A security workspace for code assessments, website review and suspicious-link in
 
 [Frontend](https://github.com/ubaidhabib0/devguard-ai-frontend) · [Backend](https://github.com/ubaidhabib0/devguard-ai-backend) · [Database](https://github.com/ubaidhabib0/devguard-ai-database) · [Case study](https://ubaid-habib.vercel.app/#devguard)
 
+### Shield AI — Privacy-first security screening
+
+[Live development web app](https://ubix-shield-web.onrender.com/) · [Source code](https://github.com/ubaidhabib0/shield-ai) · [API docs](https://ubix-shield-api-h2b6.onrender.com/docs)
+
+A Flutter and FastAPI project for explainable URL and message screening, with offline capabilities and optional hosted services.
+
 ### UBIX — Technology studio
 
 The technology brand behind my engineering projects, with a Next.js showcase for ongoing work.
